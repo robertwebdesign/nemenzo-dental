@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nemenzo Dental Clinic | Dentist on Del Carmen St, Jaro, Iloilo City</title>
+<meta name="description" content="Nemenzo Dental Clinic, 31 Del Carmen St, Jaro, Iloilo City. Your neighbourhood dentist, open until 6 PM on weekdays and Sundays by appointment. Call or text 0947 588 4099.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sage:#7E9B84;
+    --sage-d:#5C7A63;
+    --sage-l:#E7EEE7;
+    --sand:#F6F1E9;
+    --sand-2:#EDE4D6;
+    --char:#24302A;
+    --muted:#66716B;
+    --line:#E2DACB;
+    --clay:#C9805E;
+    --serif:"Instrument Serif", Georgia, serif;
+    --sans:"Instrument Sans", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--char);background:var(--sand);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+  h2{font-size:clamp(40px,5vw,62px);margin:10px 0 16px}
+  h1 em,h2 em{color:var(--sage-d)}
+  .eb{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d)}
+  .lead{color:var(--muted);font-size:18.5px;max-width:560px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px;transition:.2s;border:1.5px solid transparent}
+  .btn-dk{background:var(--char);color:var(--sand)}
+  .btn-dk:hover{background:var(--sage-d)}
+  .btn-line{border-color:var(--char)}
+  .btn-line:hover{background:var(--char);color:var(--sand)}
+
+  nav{position:sticky;top:0;z-index:30;background:rgba(246,241,233,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo .mk{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--char);display:grid;place-items:center;font-family:var(--serif);font-size:24px;font-style:italic}
+  .logo b{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1}
+  .logo small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .nav-links{display:flex;gap:30px;font-weight:500;font-size:15.5px}
+  .nav-links a:hover{color:var(--sage-d)}
+  .live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+  .dot{width:9px;height:9px;border-radius:50%;background:#B9B2A6}
+  .live.open .dot{background:#3BAA5C;box-shadow:0 0 0 4px rgba(59,170,92,.18)}
+
+  /* hero */
+  .hero{padding:70px 0 100px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+  .hero h1{font-size:clamp(54px,7.2vw,100px);margin:18px 0 24px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .meta{display:flex;gap:30px;margin-top:40px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+  .meta b{display:block;color:var(--char);font-weight:600;font-size:16px}
+
+  .sched{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:0 30px 60px -45px rgba(36,48,42,.5)}
+  .sched-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+  .sched-h h3{font-size:30px}
+  .day{display:flex;justify-content:space-between;padding:11px 14px;border-radius:12px;font-size:16px}
+  .day span:last-child{font-weight:600}
+  .day.today{background:var(--sage-l)}
+  .day.today span:first-child::after{content:" · today";color:var(--sage-d);font-weight:600}
+  .day.closed span:last-child{color:var(--muted);font-weight:500}
+  .sched .tip{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+  .sched .tip b{color:var(--char)}
+
+  /* services */
+  section{padding:100px 0}
+  .services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line)}
+  .s{padding:34px 30px 34px 0;border-bottom:1px solid var(--line)}
+  .s:nth-child(3n+2),.s:nth-child(3n+3){padding-left:30px;border-left:1px solid var(--line)}
+  .s .n{font-family:var(--serif);font-style:italic;color:var(--clay);font-size:22px}
+  .s h3{font-size:30px;margin:6px 0 8px}
+  .s p{color:var(--muted);font-size:16px}
+
+  /* after work */
+  .aw{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .clock{background:var(--sage);border-radius:50%;aspect-ratio:1;max-width:400px;margin:0 auto;position:relative;display:grid;place-items:center;color:#fff}
+  .clock::before{content:"";position:absolute;inset:18px;border:1.5px dashed rgba(255,255,255,.5);border-radius:50%}
+  .clock .t{font-family:var(--serif);font-size:clamp(64px,8vw,96px);line-height:1}
+  .clock small{display:block;text-align:center;letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin-top:6px}
+  .ticks{list-style:none;margin:24px 0 30px;display:grid;gap:14px}
+  .ticks li{display:flex;gap:12px}
+  .ticks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--sage-l);color:var(--sage-d);display:grid;place-items:center;font-weight:700;font-size:14px}
+
+  /* faq */
+  .faq{background:var(--sand-2)}
+  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+  details{background:#fff;border-radius:18px;margin-bottom:12px;border:1px solid var(--line);overflow:hidden}
+  summary{list-style:none;cursor:pointer;padding:22px 26px;font-weight:600;font-size:17.5px;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--serif);font-size:28px;line-height:.8;color:var(--sage-d);transition:.2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 26px 22px;color:var(--muted);font-size:16px}
+
+  /* visit */
+  .v-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
+  .vrow{padding:18px 0;border-bottom:1px solid var(--line)}
+  .vrow:last-of-type{border:0}
+  .vrow h4{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .vrow p{font-size:19px}
+  .map{border-radius:28px;overflow:hidden;min-height:460px;border:1px solid var(--line);background:#fff}
+  .map iframe{width:100%;height:100%;min-height:460px;border:0;filter:saturate(.7)}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14.5px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+  .mbar{display:none}
+
+  @media (max-width:960px){
+    .hero-grid,.aw,.faq-grid,.v-grid{grid-template-columns:1fr}
+    .s-grid{grid-template-columns:1fr 1fr}
+    .s:nth-child(n){padding:30px 24px;border-left:0}
+    .s:nth-child(2n){border-left:1px solid var(--line)}
+    .nav-links{display:none}
+  }
+  @media (max-width:600px){
+    section{padding:76px 0}
+    .hero{padding:40px 0 70px}
+    .s-grid{grid-template-columns:1fr}
+    .s:nth-child(n){padding:26px 0;border-left:0}
+    .sched{padding:24px 18px}
+    .clock{max-width:280px}
+    nav .btn,.logo small{display:none}
+    .nav-in .live{font-size:12px;padding:6px 10px;max-width:170px;line-height:1.3}
+    .logo b{font-size:21px}
+    .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:14px;z-index:50}
+    .mbar .btn{box-shadow:0 10px 22px -8px rgba(0,0,0,.35)}
+    .mbar .btn-line{background:#fff}
+    footer{padding-bottom:100px}
+  }
+  .ico{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.22em;flex:none}
+
+  /* MOBILE MENU */
+  .nav-toggle{display:none;position:relative;width:44px;height:44px;flex:none;margin-left:12px;padding:0;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer}
+  .nav-toggle span{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:currentColor;transition:transform .25s,opacity .2s}
+  .nav-toggle span:nth-child(1){top:15px}.nav-toggle span:nth-child(2){top:21px}.nav-toggle span:nth-child(3){top:27px}
+  nav.open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  nav.open .nav-toggle span:nth-child(2){opacity:0}
+  nav.open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .nav-links .nav-cta{display:none}
+  @media (max-width:960px){
+    .nav-toggle{display:block}
+    .nav-in>:nth-last-child(2):not(.nav-links){margin-left:auto}
+    nav.open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;z-index:60;background:var(--sand);padding:6px 24px 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 22px 36px -22px rgba(0,0,0,.4)}
+    nav.open .nav-links>a:not(.nav-cta){padding:14px 0;border-bottom:1px solid var(--line)}
+    nav.open .nav-links>a::after{display:none}
+  }
+  @media (max-width:600px){
+    nav.open .nav-links .nav-cta{display:flex;justify-content:center;margin-top:18px}
+  }
+</style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<div style="background:#1f2328;color:#f3f4f6;font:500 13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:9px 14px;position:relative;z-index:100">Preview website prepared for <strong>Nemenzo Dental Clinic</strong> &middot; not yet the official site</div>
+
+
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="logo"><span class="mk">N</span><span><b>Nemenzo Dental</b><small>Del Carmen St · Jaro</small></span></a>
+    <div class="nav-links" id="site-menu">
+      <a href="#services">Services</a>
+      <a href="#after-work">After Work</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <span class="live" id="live"><span class="dot"></span><span id="liveTxt">Clinic hours</span></span>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eb">Your neighbourhood dentist in Jaro</span>
+      <h1>Calm, careful dental care, <em>close to home.</em></h1>
+      <p class="lead">A quiet, friendly clinic on Del Carmen Street for the whole family. Open until 6 PM on weekdays, so you can see us after school or work.</p>
+      <div class="ctas" style="margin-top:32px">
+        <a class="btn btn-dk" href="tel:+639475884099">Call 0947 588 4099</a>
+        <a class="btn btn-line" href="https://m.me/NemenzoDC" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+      <div class="meta">
+        <div><b>★ 5.0 on Google</b>Rated by our patients</div>
+        <div><b>Until 6 PM</b>Monday to Friday</div>
+        <div><b>Sundays</b>By appointment</div>
+      </div>
+    </div>
+    <div class="sched" aria-label="Clinic schedule">
+      <div class="sched-h"><h3>Clinic schedule</h3><span class="live" id="live2"><span class="dot"></span><span id="liveTxt2">…</span></span></div>
+      <div id="days"></div>
+      <div class="tip"><b>Coming on a Sunday?</b> Message or call us ahead to book your slot.</div>
+    </div>
+  </div>
+</header>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <span class="eb">Services</span>
+    <h2>Everything your smile <em>needs</em></h2>
+    <p class="lead">General and family dentistry under one roof. Ask us about any treatment not listed here.</p>
+    <div class="s-grid">
+      <div class="s"><span class="n">i.</span><h3>Check-up & Consultation</h3><p>A careful exam and an honest plan for your teeth.</p></div>
+      <div class="s"><span class="n">ii.</span><h3>Cleaning</h3><p>Oral prophylaxis to remove plaque and tartar and keep gums healthy.</p></div>
+      <div class="s"><span class="n">iii.</span><h3>Fillings</h3><p>Repair cavities and chips with tooth-coloured restorations.</p></div>
+      <div class="s"><span class="n">iv.</span><h3>Extraction</h3><p>Gentle removal when a tooth can no longer be saved.</p></div>
+      <div class="s"><span class="n">v.</span><h3>Dentures</h3><p>Partial and full dentures, fitted for comfort.</p></div>
+      <div class="s"><span class="n">vi.</span><h3>Kids' Dental Care</h3><p>Patient, friendly visits that help children feel at ease.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="after-work">
+  <div class="wrap aw">
+    <div class="clock" aria-hidden="true"><div><div class="t">6 PM</div><small>Open late weekdays</small></div></div>
+    <div>
+      <span class="eb">Busy schedule?</span>
+      <h2>See the dentist <em>after work</em></h2>
+      <p class="lead">No need to file a leave or pull the kids out of class. We stay open until 6 PM from Monday to Friday, and Saturdays until 5 PM.</p>
+      <ul class="ticks">
+        <li>Walk in, or message ahead to reserve your time</li>
+        <li>Right in Jaro, easy to reach from home or school</li>
+        <li>Sunday appointments available on request</li>
+      </ul>
+      <a class="btn btn-dk" href="tel:+639475884099">Reserve a Slot</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eb">FAQ</span>
+      <h2>Good to know before your <em>visit</em></h2>
+      <p class="lead">Still have questions? Call or text us and we'll be happy to help.</p>
+    </div>
+    <div>
+      <details open><summary>Do I need an appointment?</summary><p>Walk-ins are welcome during clinic hours, but messaging ahead helps us prepare and lessens your waiting time. Sundays are by appointment only.</p></details>
+      <details><summary>How often should I have my teeth cleaned?</summary><p>Most people should have a check-up and cleaning every six months. We'll recommend the right schedule for your teeth.</p></details>
+      <details><summary>Do you treat children?</summary><p>Yes. We see patients of all ages and take extra time to make kids comfortable on their visit.</p></details>
+      <details><summary>How much will my treatment cost?</summary><p>Costs depend on the treatment you need. We'll always explain your options and the price before we begin.</p></details>
+      <details><summary>Where exactly are you located?</summary><p>31 Del Carmen Street, Jaro, Iloilo City. Tap "Directions" below to open us in Google Maps.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap v-grid">
+    <div>
+      <span class="eb">Visit us</span>
+      <h2>On Del Carmen St, <em>Jaro</em></h2>
+      <div class="vrow"><h4>Address</h4><p>31 Del Carmen St, Jaro, Iloilo City</p></div>
+      <div class="vrow"><h4>Hours</h4><p>Mon – Fri · 9 AM – 6 PM<br>Sat · 9 AM – 5 PM<br>Sun · By appointment</p></div>
+      <div class="vrow"><h4>Call or text</h4><p><a href="tel:+639475884099">0947 588 4099</a></p></div>
+      <div class="vrow"><h4>Social</h4><p><a href="https://www.facebook.com/NemenzoDC" target="_blank" rel="noopener">Facebook</a> · Instagram @nemenzodentaliloilo</p></div>
+      <div class="ctas" style="margin-top:24px">
+        <a class="btn btn-dk" href="tel:+639475884099">Call Now</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/place/Nemenzo+Dental+Clinic/data=!4m2!3m1!1s0x33aee5000b266b59:0x135ddfadf612511d" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe loading="lazy" title="Map to Nemenzo Dental Clinic" src="https://www.google.com/maps?q=10.7175996,122.562512&z=17&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#top" class="logo"><span class="mk">N</span><span><b>Nemenzo Dental Clinic</b></span></a>
+    <span>© 2026 Nemenzo Dental Clinic · Jaro, Iloilo City</span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-dk" href="tel:+639475884099">Call</a>
+  <a class="btn btn-line" href="https://m.me/NemenzoDC" target="_blank" rel="noopener">Message</a>
+</div>
+
+<script>
+  // Clinic hours in Philippine time (24h). null = by appointment.
+  const H={0:null,1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18],6:[9,17]};
+  const NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const fmt=h=>(h>12?h-12:h)+(h>=12?' PM':' AM');
+  const ph=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Manila'}));
+  const d=ph.getDay(),hr=ph.getHours()+ph.getMinutes()/60;
+  const open=H[d]&&hr>=H[d][0]&&hr<H[d][1];
+  let txt;
+  if(open) txt='Open now · until '+fmt(H[d][1]);
+  else if(!H[d]) txt='By appointment today';
+  else if(hr<H[d][0]) txt='Opens today at '+fmt(H[d][0]);
+  else {let n=(d+1)%7;while(!H[n])n=(n+1)%7;txt='Closed · opens '+(n===(d+1)%7?'tomorrow':NAMES[n])+' '+fmt(H[n][0]);}
+  ['live','live2'].forEach(id=>document.getElementById(id).classList.toggle('open',!!open));
+  document.getElementById('liveTxt').textContent=txt;
+  document.getElementById('liveTxt2').textContent=open?'Open now':'Closed now';
+  const order=[1,2,3,4,5,6,0];
+  document.getElementById('days').innerHTML=order.map(i=>`<div class="day${i===d?' today':''}${H[i]?'':' closed'}"><span>${NAMES[i]}</span><span>${H[i]?fmt(H[i][0])+' – '+fmt(H[i][1]):'By appointment'}</span></div>`).join('');
+</script>
+<script>
+(()=>{const n=document.querySelector('nav'),b=n&&n.querySelector('.nav-toggle');if(!b)return;
+const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};
+b.addEventListener('click',e=>{e.stopPropagation();set(!n.classList.contains('open'))});
+n.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>set(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+document.addEventListener('click',e=>{if(!n.contains(e.target))set(false)});
+addEventListener('resize',()=>{if(innerWidth>960)set(false)});})();
+</script>
+</body>
+</html>
